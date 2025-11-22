@@ -130,4 +130,5 @@ ggplot(mpg,
   theme_ridges() +
   labs("highay by auto class") +
   theme(legend.position = "none")
+
   
